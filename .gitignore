@@ -6,10 +6,9 @@ sim_output/
 models/
 
 # --- 03.12: не в репозитории (большое / чужой код / локальное) ---
-# сторонний код: OpenHomie, mujoco_menagerie, cyclonedds, unitree_rl_gym, unitree_r1 — скачивать отдельно
-vendor/
-wheels/
-*.whl
+# vendor/ — В репозитории (03.12, по просьбе пользователя): OpenHomie, mujoco_menagerie, unitree_rl_gym, cyclonedds,
+# unitree_r1. Откуда и какой коммит — docs/HANDOFF_RU.md. Временные сцены симуляции (sim_g1 пишет и удаляет) — нет:
+vendor/mujoco_menagerie/unitree_g1/_*.xml
 *.bak*
 *.mp4
 .claude/settings.local.json
