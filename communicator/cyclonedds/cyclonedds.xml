@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<CycloneDDS>
+  <Domain Id="any">
+    <General>
+      <Interfaces>
+        <NetworkInterface address="192.168.123.222" priority="default" multicast="default" />
+      </Interfaces>
+    </General>
+    <Discovery>
+      <EnableTopicDiscoveryEndpoints>true</EnableTopicDiscoveryEndpoints>
+    </Discovery>
+  </Domain>
+</CycloneDDS>

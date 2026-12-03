@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+*.log
+sim_output/
+models/
+
+# --- 03.12: не в репозитории (большое / чужой код / локальное) ---
+# сторонний код: OpenHomie, mujoco_menagerie, cyclonedds, unitree_rl_gym, unitree_r1 — скачивать отдельно
+vendor/
+wheels/
+*.whl
+*.bak*
+*.mp4
+.claude/settings.local.json

@@ -1,0 +1,10 @@
+# Робот G1 ведёт подкаст (нужен интернет): распознавание речи, нейросеть Claude, синтез голоса.
+# Ставить поверх requirements.txt и requirements-extras.txt.
+anthropic
+faster-whisper
+piper-tts
+edge-tts
+sounddevice
+av
+numpy
+unitree_sdk2py @ git+https://github.com/unitreerobotics/unitree_sdk2_python.git
